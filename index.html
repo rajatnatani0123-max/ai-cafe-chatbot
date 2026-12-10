@@ -1,24 +1,621 @@
 <!doctype html>
-<html lang="en"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="theme-color" content="#17130f"><meta name="description" content="Atelier Café — a premium coffee house in Jaipur."><title>Atelier Café — Premium Coffee House</title><link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://images.unsplash.com"><link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:ital,wght@0,500;0,600;0,700;1,500;1,600&display=swap" rel="stylesheet"><link rel="stylesheet" href="styles.css"></head><body>
-<div class="announcement">A SMALL RITUAL, A BIGGER SMILE <span>✳</span> JAIPUR · OPEN DAILY 8 AM—9 PM <a href="#visit">FIND YOUR WAY ↗</a></div>
-<header class="header"><a class="logo" href="#home" aria-label="Atelier Café home"><span class="logo-icon">a</span><span>atelier<small>COFFEE · BAKERY · SLOW LIVING</small></span></a><button class="menu-toggle" id="menuToggle" aria-label="Toggle navigation" aria-expanded="false">☰</button><nav id="mainNav"><a href="#home">Home</a><a href="#menu">The menu</a><a href="#ritual">Our ritual</a><a href="#gallery">Spaces</a><a href="#booking">Reservations</a><a href="#visit">Find us</a></nav><div class="header-actions"><button class="cart-button" id="cartOpen">Bag <span id="cartCount">0</span></button><a class="button dark header-book" href="#booking">Save a seat ↗</a></div></header>
-<main id="home">
-<section class="hero page-section"><div class="hero-copy"><p class="kicker">✦ YOUR DAILY ESCAPE, REIMAGINED</p><h1>Good coffee.<br><em>Great atmosphere.</em></h1><p class="hero-desc">Step into a little world of warm lights, slow pours, and coffee worth lingering over.</p><div class="hero-buttons"><a class="button dark" href="#menu">Discover our coffee ↗</a><a class="text-link" href="#ritual">The Atelier story ↗</a></div><div class="hero-meta"><span>✦ SPECIALTY ROASTS</span><span>✦ HANDCRAFTED DAILY</span><span>✦ MADE IN JAIPUR</span></div></div><div class="hero-visual"><div class="hero-photo"><img src="https://images.unsplash.com/photo-1445116572660-236099ec97a0?auto=format&fit=crop&w=1600&q=90" alt="Warm illuminated premium coffee house"><div class="photo-tag"><small>ATELIER COFFEE HOUSE</small><strong>stay a little.</strong></div></div><div class="orbit-stamp">COFFEE<br>· CULTURE · <span>✦</span><br>CRAFT</div><div class="hero-note">No rush. Just good things.</div></div><a class="scroll-cue" href="#menu">SCROLL TO EXPLORE ↓</a></section>
-<div class="ticker"><span>GOOD COFFEE, NO RUSH</span> ✳ <span>MADE WITH HEART IN JAIPUR</span> ✳ <span>YOUR TABLE IS WAITING</span> ✳ <span>GOOD COFFEE, NO RUSH</span></div>
-<section class="section menu-section page-section" id="menu"><div class="section-top reveal"><div><p class="kicker">THE MENU · MADE WITH INTENTION</p><h2>A little something<br>for <em>your mood.</em></h2><p class="section-desc">The classics you love, served with our own little twist.</p></div><div class="menu-side-note"><span class="scribble">♡</span><p>Made fresh.<br>Made to make you smile.</p></div></div><div class="menu-controls reveal"><div class="filters"><button class="filter active" data-filter="all">Everything</button><button class="filter" data-filter="coffee">Coffee</button><button class="filter" data-filter="bakery">Bakery</button><button class="filter" data-filter="brunch">Brunch</button><button class="filter" data-filter="cold">Cold & lovely</button></div><label class="search">⌕ <input id="menuSearch" type="search" placeholder="A little craving?" aria-label="Search menu"></label></div><div class="menu-grid" id="menuGrid">
-<article class="menu-card reveal" data-category="coffee" data-name="espresso"><div class="menu-image"><img src="https://images.unsplash.com/photo-1510707577719-ae7c4b4f5e3f?auto=format&fit=crop&w=700&q=85" alt="Espresso shot"><span class="item-tag">THE LITTLE WAKE-UP</span></div><div class="item-details"><div><small>COFFEE · 30 ML</small><h3>Espresso</h3><p>Bold, balanced, beautifully simple.</p></div><div class="item-buy"><b>₹100</b><button class="add-item" data-item="Espresso" data-price="100" aria-label="Add Espresso">+</button></div></div></article>
-<article class="menu-card reveal" data-category="coffee" data-name="americano"><div class="menu-image"><img src="https://images.unsplash.com/photo-1514436246365-3f9c7a6d6fbd?auto=format&fit=crop&w=700&q=85" alt="Americano"><span class="item-tag">A DAILY CLASSIC</span></div><div class="item-details"><div><small>COFFEE · 180 ML</small><h3>Americano</h3><p>Espresso softened with hot water.</p></div><div class="item-buy"><b>₹130</b><button class="add-item" data-item="Americano" data-price="130" aria-label="Add Americano">+</button></div></div></article>
-<article class="menu-card reveal" data-category="coffee" data-name="cappuccino"><div class="menu-image"><img src="https://images.unsplash.com/photo-1509042239860-f550ce710b93?auto=format&fit=crop&w=700&q=85" alt="Cappuccino"><span class="item-tag">HOUSE FAVOURITE</span></div><div class="item-details"><div><small>COFFEE · 180 ML</small><h3>Cappuccino</h3><p>Espresso, silky milk, cloud-soft foam.</p></div><div class="item-buy"><b>₹160</b><button class="add-item" data-item="Cappuccino" data-price="160" aria-label="Add Cappuccino">+</button></div></div></article>
-<article class="menu-card reveal" data-category="coffee" data-name="latte"><div class="menu-image"><img src="https://images.unsplash.com/photo-1461023058943-07fcbe16d735?auto=format&fit=crop&w=700&q=85" alt="Latte"><span class="item-tag">YOUR SOFT LANDING</span></div><div class="item-details"><div><small>COFFEE · 240 ML</small><h3>Latte</h3><p>Smooth espresso and warm, velvety milk.</p></div><div class="item-buy"><b>₹170</b><button class="add-item" data-item="Latte" data-price="170" aria-label="Add Latte">+</button></div></div></article>
-<article class="menu-card reveal" data-category="coffee" data-name="mocha"><div class="menu-image"><img src="https://images.unsplash.com/photo-1578314675249-a6910f80cc4e?auto=format&fit=crop&w=700&q=85" alt="Mocha"><span class="item-tag">COFFEE MEETS COCOA</span></div><div class="item-details"><div><small>COFFEE · 240 ML</small><h3>Mocha</h3><p>Espresso, chocolate, a little indulgence.</p></div><div class="item-buy"><b>₹190</b><button class="add-item" data-item="Mocha" data-price="190" aria-label="Add Mocha">+</button></div></div></article>
-<article class="menu-card reveal" data-category="cold" data-name="masala chai"><div class="menu-image"><img src="https://images.unsplash.com/photo-1571934811356-5cc061b6821f?auto=format&fit=crop&w=700&q=85" alt="Masala chai"><span class="item-tag">A WARM HUG</span></div><div class="item-details"><div><small>TEA · 150 ML</small><h3>Masala Chai</h3><p>Comforting tea with warming spices.</p></div><div class="item-buy"><b>₹90</b><button class="add-item" data-item="Masala Chai" data-price="90" aria-label="Add Masala Chai">+</button></div></div></article>
-<article class="menu-card reveal" data-category="bakery" data-name="butter croissant"><div class="menu-image"><img src="https://images.unsplash.com/photo-1555507036-ab1f4038808a?auto=format&fit=crop&w=700&q=85" alt="Butter croissant"><span class="item-tag">BAKED THIS MORNING</span></div><div class="item-details"><div><small>BAKERY</small><h3>Butter Croissant</h3><p>Golden, flaky, folded with butter.</p></div><div class="item-buy"><b>₹160</b><button class="add-item" data-item="Butter Croissant" data-price="160" aria-label="Add Butter Croissant">+</button></div></div></article>
-<article class="menu-card reveal" data-category="brunch" data-name="avocado sourdough"><div class="menu-image"><img src="https://images.unsplash.com/photo-1525351484163-7529414344d8?auto=format&fit=crop&w=700&q=85" alt="Avocado sourdough toast"><span class="item-tag">BRUNCH PICK</span></div><div class="item-details"><div><small>BRUNCH</small><h3>Avocado Sourdough</h3><p>Whipped avocado, chilli, fresh lemon.</p></div><div class="item-buy"><b>₹290</b><button class="add-item" data-item="Avocado Sourdough" data-price="290" aria-label="Add Avocado Sourdough">+</button></div></div></article>
-<article class="menu-card reveal" data-category="bakery" data-name="chocolate brownie"><div class="menu-image"><img src="https://images.unsplash.com/photo-1606313564200-e75d5e30476c?auto=format&fit=crop&w=700&q=85" alt="Chocolate brownie"><span class="item-tag">A LITTLE INDULGENCE</span></div><div class="item-details"><div><small>BAKERY</small><h3>Chocolate Brownie</h3><p>Rich cocoa, fudgy centre, crisp edges.</p></div><div class="item-buy"><b>₹150</b><button class="add-item" data-item="Chocolate Brownie" data-price="150" aria-label="Add Chocolate Brownie">+</button></div></div></article>
-</div><p class="menu-note">Café menu sample for academic project. Core coffee & chai prices match the Botpress FAQ knowledge source.</p><div class="menu-bottom reveal"><span>GOOD THINGS COME IN CUPS <span class="scribble">♡</span></span><a class="button outline" href="#booking">Pair it with a table ↗</a></div></section>
-<section class="ritual section page-section" id="ritual"><div class="ritual-photo reveal"><img src="https://images.unsplash.com/photo-1511920170033-f8396924c348?auto=format&fit=crop&w=1000&q=85" alt="Barista preparing coffee with care"><span class="image-caption">A LITTLE CARE IN EVERY CUP</span></div><div class="ritual-copy reveal"><p class="kicker">OUR LITTLE RITUAL</p><h2>Not just coffee.<br><em>A feeling.</em></h2><p>We believe the everyday deserves to feel special. So we source thoughtfully, brew patiently, and make a little room for you to just be.</p><div class="ritual-steps"><div><span>01</span><strong>Thoughtfully sourced</strong><p>Good ingredients. No shortcuts.</p></div><div><span>02</span><strong>Slowly, lovingly brewed</strong><p>Every cup gets our full attention.</p></div><div><span>03</span><strong>Served with a smile</strong><p>Your favourite pause in the day.</p></div></div><a class="text-link" href="#visit">Come feel it for yourself ↗</a></div></section>
-<section class="gallery section page-section" id="gallery"><div class="section-top reveal"><div><p class="kicker">CORNERS THAT FEEL LIKE HOME</p><h2>Stay for the <em>atmosphere.</em></h2></div><p class="section-desc">Sunlit seats, soft conversations, little moments.</p></div><div class="gallery-grid"><figure class="reveal"><img src="https://images.unsplash.com/photo-1501339847302-ac426a4a7cbb?auto=format&fit=crop&w=900&q=85" alt="Café seating and warm ambience"><figcaption>THE SUNNY CORNER <span>01</span></figcaption></figure><figure class="reveal"><img src="https://images.unsplash.com/photo-1495474472287-4d71bcdd2085?auto=format&fit=crop&w=900&q=85" alt="Coffee served on a table"><figcaption>YOUR COFFEE MOMENT <span>02</span></figcaption></figure><figure class="reveal"><img src="https://images.unsplash.com/photo-1559925393-8be0ec4767c8?auto=format&fit=crop&w=900&q=85" alt="Inviting café interior"><figcaption>A PLACE TO UNWIND <span>03</span></figcaption></figure></div></section>
-<section class="visit page-section" id="visit"><div class="visit-intro reveal"><p class="kicker">YOUR TABLE IS WAITING</p><h2>Come as you are.<br><em>Stay awhile.</em></h2><p>Bring a friend, bring a book, or bring absolutely no plans.</p><div class="visit-art">see you<br><em>soon ♡</em></div></div><div class="visit-details reveal"><div><small>FIND OUR LITTLE CORNER</small><strong>Jaipur, Rajasthan, India</strong><span>Sample location for project prototype.</span></div><div><small>WHEN WE’RE HERE</small><strong>Every day · 8 AM – 9 PM</strong></div><div><small>A NOTE TO US</small><strong>hello@ateliercafe.example</strong><span>Sample contact detail.</span></div><form id="booking" class="booking"><p class="kicker">SAVE YOUR SEAT · DEMO RESERVATION</p><div class="booking-fields"><label>Your name<input name="name" required placeholder="What should we call you?"></label><label>Guests<select name="guests"><option>2 guests</option><option>1 guest</option><option>3 guests</option><option>4 guests</option><option>5+ guests</option></select></label><label>Date<input name="date" type="date" required></label><label>Time<select name="time"><option>10:00 AM</option><option>11:00 AM</option><option>12:00 PM</option><option>1:00 PM</option><option>4:00 PM</option><option>5:00 PM</option><option>6:00 PM</option><option>7:00 PM</option></select></label></div><button class="button light" type="submit">Request a table <span>↗</span></button><span class="booking-note">Demo reservation only — no real booking is sent.</span></form></div></section></main>
-<footer><a class="logo" href="#home"><span class="logo-icon">a</span><span>atelier<small>COFFEE · BAKERY · SLOW LIVING</small></span></a><span>© 2026 Atelier Café · Coffee · Culture · Craft</span><div><a href="#menu">Menu</a><a href="#visit">Visit</a><a href="#home">Back to top ↑</a></div></footer>
-<div class="cart-drawer" id="cartDrawer" aria-hidden="true"><div class="drawer-head"><div><small>YOUR LITTLE ORDER</small><h3>Your bag <span class="scribble">♡</span></h3></div><button id="cartClose" class="close-button" aria-label="Close bag">×</button></div><div id="cartItems" class="cart-items"><p class="empty-cart">Your bag is waiting for something lovely.</p></div><div class="cart-total"><span>Total</span><b id="cartTotal">₹0</b></div><button class="button dark checkout" id="checkout">Continue <span>↗</span></button><p class="cart-disclaimer">Demo checkout only. No payment is processed.</p></div><div class="overlay" id="overlay"></div><div class="toast" id="toast" role="status" aria-live="polite"></div>
-<script src="script.js"></script><link rel="stylesheet" href="https://vdk-viber-runtime-prod.bot.botpress.host/edge/webchat.css"><script src="https://vdk-viber-runtime-prod.bot.botpress.host/edge/webchat.js"></script><script>fetch("https://vdk-viber-runtime-prod.bot.botpress.host/edge/bots/7b20c214-4bb2-42b7-933c-8999a014453d/config").then(r=>r.json()).then(({webchat})=>VdkEdgeWebchat.mount({...webchat,mode:"bubble",baseUrl:"https://vdk-viber-runtime-prod.bot.botpress.host",botId:"7b20c214-4bb2-42b7-933c-8999a014453d"})).catch(e=>console.error("Botpress webchat initialization failed",e));</script></body></html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#0b0806">
+  <meta name="description" content="Atelier Café — An ultra-premium specialty coffee house, slow bakery, and immersive 3D sensory experience in Jaipur.">
+  <title>Atelier Café — Specialty Coffee House &amp; Slow Living · Jaipur</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="preconnect" href="https://images.unsplash.com">
+  <link href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&family=Plus+Jakarta+Sans:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <!-- Cinematic Preloader Curtain -->
+  <div class="preloader" id="preloader" aria-hidden="true">
+    <div class="preloader-inner">
+      <div class="preloader-seal">a</div>
+      <p class="preloader-brand">ATELIER CAFÉ</p>
+      <p class="preloader-sub">JAIPUR · SPECIALTY ROASTERY</p>
+      <div class="preloader-track"><span class="preloader-bar" id="preloaderBar"></span></div>
+    </div>
+  </div>
+
+  <!-- Scroll Progress Hairline & Film Grain -->
+  <div class="scroll-progress" id="scrollProgress" aria-hidden="true"></div>
+  <div class="film-grain" aria-hidden="true"></div>
+
+  <!-- Persistent 3D WebGL Stage -->
+  <div class="webgl-backdrop" aria-hidden="true">
+    <canvas id="atelierCanvas"></canvas>
+    <div class="webgl-vignette"></div>
+    <div class="webgl-fallback" id="webglFallback">
+      <div class="fallback-orb"></div>
+    </div>
+  </div>
+
+  <!-- Announcement Ribbon -->
+  <div class="announcement">
+    <span>✦</span> A SMALL RITUAL, A GRAND PAUSE <span>·</span> JAIPUR · OPEN DAILY 8:00 AM — 9:00 PM
+    <a href="#visit">RESERVE YOUR CORNER ↗</a>
+  </div>
+
+  <!-- Editorial Header -->
+  <header class="header" id="siteHeader">
+    <a class="logo" href="#home" aria-label="Atelier Café home">
+      <span class="logo-icon">a</span>
+      <span>atelier<small>COFFEE · BAKERY · SLOW LIVING</small></span>
+    </a>
+
+    <button class="menu-toggle" id="menuToggle" aria-label="Toggle navigation" aria-expanded="false">☰</button>
+
+    <nav id="mainNav" aria-label="Primary navigation">
+      <a href="#home">Home</a>
+      <a href="#menu">Collection</a>
+      <a href="#ritual">The Craft</a>
+      <a href="#gallery">Spaces</a>
+      <a href="#booking">Reservations</a>
+      <a href="#visit">Find us</a>
+    </nav>
+
+    <div class="header-actions">
+      <button class="cart-button" id="cartOpen" aria-label="Open tasting bag">
+        <span>Bag</span>
+        <b id="cartCount">0</b>
+      </button>
+      <a class="button gold header-book" href="#booking">Save a seat <span>↗</span></a>
+    </div>
+  </header>
+
+  <main id="home">
+    <!-- Chapter 01: Full-Viewport 3D Hero -->
+    <section class="hero page-section" data-scene-chapter="hero">
+      <div class="hero-copy">
+        <p class="kicker">✦ JAIPUR · SINGLE ESTATE ROASTERY</p>
+        <h1>
+          The Art of<br>
+          <em>Slow Extraction.</em>
+        </h1>
+        <p class="hero-desc">
+          Step into an intimate sanctuary of obsidian stone, burnished brass, and unhurried nine-bar pours crafted from high-altitude harvests.
+        </p>
+
+        <div class="hero-buttons">
+          <a class="button gold" href="#menu">Explore the collection <span>↗</span></a>
+          <a class="text-link" href="#ritual">Enter the 3D craft <span>↗</span></a>
+        </div>
+
+        <div class="hero-meta">
+          <span>✦ 92°C SPRING EXTRACTION</span>
+          <span>✦ HAND-LAMINATED DAILY</span>
+          <span>✦ ROASTED IN JAIPUR</span>
+        </div>
+      </div>
+
+      <!-- Interactive 3D Stage Viewport Window -->
+      <div class="hero-stage" id="heroStage">
+        <div class="stage-reticle stage-reticle-tl" aria-hidden="true"></div>
+        <div class="stage-reticle stage-reticle-br" aria-hidden="true"></div>
+
+        <div class="orbit-stamp" aria-hidden="true">
+          SINGLE<br>· ESTATE · <span>✦</span><br>CRAFT
+        </div>
+
+        <div class="stage-hud-top">
+          <span class="hud-pill"><i class="pulse-dot"></i> LIVE 3D VESSEL</span>
+          <span class="hud-coords" id="hudCoords">26.9124° N · 75.7873° E</span>
+        </div>
+
+        <!-- Drag Hint & Lighting Mood Switcher -->
+        <div class="stage-hud-bottom">
+          <div class="stage-telemetry">
+            <small id="moodLabel">NOCTURNE GOLD · SIGNATURE</small>
+            <strong id="moodSpec">Double Ristretto · 30 ml · Tiger Crema</strong>
+          </div>
+
+          <div class="mood-switcher" role="group" aria-label="3D Studio Lighting Mood">
+            <button class="mood-btn active" data-mood="nocturne" type="button">Nocturne</button>
+            <button class="mood-btn" data-mood="dawn" type="button">Dawn Crema</button>
+            <button class="mood-btn" data-mood="origin" type="button">Single Origin</button>
+          </div>
+        </div>
+
+        <p class="drag-hint">DRAG VESSEL TO ORBIT · SCROLL TO TRAVEL</p>
+      </div>
+
+      <a class="scroll-cue" href="#menu">
+        <span>SCROLL TO EXPLORE</span>
+        <i aria-hidden="true">↓</i>
+      </a>
+    </section>
+
+    <!-- Editorial Marquee Ticker -->
+    <div class="ticker" aria-hidden="true">
+      <div class="ticker-track">
+        <span>SINGLE ESTATE ARABICA</span> ✳ <span>9-BAR PRECISION EXTRACTION</span> ✳ <span>MADE WITH HEART IN JAIPUR</span> ✳ <span>SMALL-BATCH LAMINATED BAKERY</span> ✳ <span>YOUR TABLE IS WAITING</span> ✳
+        <span>SINGLE ESTATE ARABICA</span> ✳ <span>9-BAR PRECISION EXTRACTION</span> ✳ <span>MADE WITH HEART IN JAIPUR</span> ✳ <span>SMALL-BATCH LAMINATED BAKERY</span> ✳ <span>YOUR TABLE IS WAITING</span> ✳
+      </div>
+    </div>
+
+    <!-- Chapter 02: Curated Collection / Menu -->
+    <section class="section menu-section page-section" id="menu" data-scene-chapter="menu">
+      <div class="section-top reveal">
+        <div>
+          <p class="kicker">THE COLLECTION · CURATED DAILY</p>
+          <h2>A signature pour<br>for <em>every mood.</em></h2>
+          <p class="section-desc">Each cup is calibrated to order; click any creation for origin notes, tasting profile, and artisan pairings.</p>
+        </div>
+        <div class="menu-side-note">
+          <span class="scribble">✦</span>
+          <p>Small-batch roasts.<br>Unhurried hospitality.</p>
+        </div>
+      </div>
+
+      <div class="menu-controls reveal">
+        <div class="filters" role="tablist" aria-label="Menu categories">
+          <button class="filter active" data-filter="all" type="button">Everything</button>
+          <button class="filter" data-filter="coffee" type="button">Coffee</button>
+          <button class="filter" data-filter="bakery" type="button">Bakery</button>
+          <button class="filter" data-filter="brunch" type="button">Brunch</button>
+          <button class="filter" data-filter="cold" type="button">Chai &amp; Spiced</button>
+        </div>
+
+        <label class="search">
+          <span aria-hidden="true">⌕</span>
+          <input id="menuSearch" type="search" placeholder="Search espresso, chai, sourdough..." aria-label="Search menu">
+        </label>
+      </div>
+
+      <div class="menu-grid" id="menuGrid">
+        <article class="menu-card reveal" data-id="espresso" data-category="coffee" data-name="espresso single origin ristretto dark cocoa">
+          <div class="menu-image" data-open-dossier="espresso">
+            <img src="https://images.unsplash.com/photo-1514432324607-a09d9b4aefdd?auto=format&fit=crop&w=800&q=85" alt="Espresso shot with rich tiger crema">
+            <span class="item-tag">THE LITTLE WAKE-UP</span>
+            <span class="dossier-chip">Tasting Notes ↗</span>
+          </div>
+          <div class="item-details">
+            <div>
+              <small>COFFEE · 30 ML</small>
+              <h3 data-open-dossier="espresso">Espresso</h3>
+              <p>Bold, balanced, velvet tiger crema with dark cocoa finish.</p>
+            </div>
+            <div class="item-buy">
+              <b>₹100</b>
+              <button class="add-item" data-item="Espresso" data-price="100" aria-label="Add Espresso to bag" type="button">+</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="menu-card reveal" data-id="americano" data-category="coffee" data-name="americano classic black coffee">
+          <div class="menu-image" data-open-dossier="americano">
+            <img src="https://images.unsplash.com/photo-1497935586351-b67a49e012bf?auto=format&fit=crop&w=800&q=85" alt="Americano coffee in dark ceramic cup">
+            <span class="item-tag">A DAILY CLASSIC</span>
+            <span class="dossier-chip">Tasting Notes ↗</span>
+          </div>
+          <div class="item-details">
+            <div>
+              <small>COFFEE · 180 ML</small>
+              <h3 data-open-dossier="americano">Americano</h3>
+              <p>Double espresso lengthened gently with 92°C spring water.</p>
+            </div>
+            <div class="item-buy">
+              <b>₹130</b>
+              <button class="add-item" data-item="Americano" data-price="130" aria-label="Add Americano to bag" type="button">+</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="menu-card reveal" data-id="cappuccino" data-category="coffee" data-name="cappuccino microfoam house favourite">
+          <div class="menu-image" data-open-dossier="cappuccino">
+            <img src="https://images.unsplash.com/photo-1509042239860-f550ce710b93?auto=format&fit=crop&w=800&q=85" alt="Cappuccino with sculpted microfoam" loading="lazy">
+            <span class="item-tag">HOUSE FAVOURITE</span>
+            <span class="dossier-chip">Tasting Notes ↗</span>
+          </div>
+          <div class="item-details">
+            <div>
+              <small>COFFEE · 180 ML</small>
+              <h3 data-open-dossier="cappuccino">Cappuccino</h3>
+              <p>Espresso, silky steamed milk, and cloud-soft microfoam.</p>
+            </div>
+            <div class="item-buy">
+              <b>₹160</b>
+              <button class="add-item" data-item="Cappuccino" data-price="160" aria-label="Add Cappuccino to bag" type="button">+</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="menu-card reveal" data-id="latte" data-category="coffee" data-name="latte velvet steamed milk">
+          <div class="menu-image" data-open-dossier="latte">
+            <img src="https://images.unsplash.com/photo-1461023058943-07fcbe16d735?auto=format&fit=crop&w=800&q=85" alt="Latte with delicate rosetta pour" loading="lazy">
+            <span class="item-tag">YOUR SOFT LANDING</span>
+            <span class="dossier-chip">Tasting Notes ↗</span>
+          </div>
+          <div class="item-details">
+            <div>
+              <small>COFFEE · 240 ML</small>
+              <h3 data-open-dossier="latte">Latte</h3>
+              <p>Smooth house espresso folded into warm, velvety milk.</p>
+            </div>
+            <div class="item-buy">
+              <b>₹170</b>
+              <button class="add-item" data-item="Latte" data-price="170" aria-label="Add Latte to bag" type="button">+</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="menu-card reveal" data-id="mocha" data-category="coffee" data-name="mocha dark chocolate cocoa espresso">
+          <div class="menu-image" data-open-dossier="mocha">
+            <img src="https://images.unsplash.com/photo-1578314675249-a6910f80cc4e?auto=format&fit=crop&w=800&q=85" alt="Mocha with rich dark cocoa crema" loading="lazy">
+            <span class="item-tag">COFFEE MEETS COCOA</span>
+            <span class="dossier-chip">Tasting Notes ↗</span>
+          </div>
+          <div class="item-details">
+            <div>
+              <small>COFFEE · 240 ML</small>
+              <h3 data-open-dossier="mocha">Mocha</h3>
+              <p>Espresso, 70% dark cocoa ganache, and satin foam.</p>
+            </div>
+            <div class="item-buy">
+              <b>₹190</b>
+              <button class="add-item" data-item="Mocha" data-price="190" aria-label="Add Mocha to bag" type="button">+</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="menu-card reveal" data-id="masala-chai" data-category="cold" data-name="masala chai spiced tea cardamom ginger">
+          <div class="menu-image" data-open-dossier="masala-chai">
+            <img src="https://images.unsplash.com/photo-1571934811356-5cc061b6821f?auto=format&fit=crop&w=800&q=85" alt="Spiced Masala Chai simmering with botanicals" loading="lazy">
+            <span class="item-tag">A WARM HUG</span>
+            <span class="dossier-chip">Tasting Notes ↗</span>
+          </div>
+          <div class="item-details">
+            <div>
+              <small>TEA · 150 ML</small>
+              <h3 data-open-dossier="masala-chai">Masala Chai</h3>
+              <p>Single-estate Assam simmered with crushed cardamom &amp; ginger.</p>
+            </div>
+            <div class="item-buy">
+              <b>₹90</b>
+              <button class="add-item" data-item="Masala Chai" data-price="90" aria-label="Add Masala Chai to bag" type="button">+</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="menu-card reveal" data-id="butter-croissant" data-category="bakery" data-name="butter croissant pastry laminated flaky">
+          <div class="menu-image" data-open-dossier="butter-croissant">
+            <img src="https://images.unsplash.com/photo-1555507036-ab1f4038808a?auto=format&fit=crop&w=800&q=85" alt="Golden laminated Butter Croissant" loading="lazy">
+            <span class="item-tag">BAKED THIS MORNING</span>
+            <span class="dossier-chip">Tasting Notes ↗</span>
+          </div>
+          <div class="item-details">
+            <div>
+              <small>BAKERY · MORNING BATCH</small>
+              <h3 data-open-dossier="butter-croissant">Butter Croissant</h3>
+              <p>27-layer golden pastry folded with cultured French butter.</p>
+            </div>
+            <div class="item-buy">
+              <b>₹160</b>
+              <button class="add-item" data-item="Butter Croissant" data-price="160" aria-label="Add Butter Croissant to bag" type="button">+</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="menu-card reveal" data-id="avocado-sourdough" data-category="brunch" data-name="avocado sourdough toast brunch">
+          <div class="menu-image" data-open-dossier="avocado-sourdough">
+            <img src="https://images.unsplash.com/photo-1525351484163-7529414344d8?auto=format&fit=crop&w=800&q=85" alt="Artisan Avocado Sourdough toast" loading="lazy">
+            <span class="item-tag">BRUNCH PICK</span>
+            <span class="dossier-chip">Tasting Notes ↗</span>
+          </div>
+          <div class="item-details">
+            <div>
+              <small>BRUNCH · COUNTRY LOAF</small>
+              <h3 data-open-dossier="avocado-sourdough">Avocado Sourdough</h3>
+              <p>Whipped avocado, house chilli oil, and preserved lemon.</p>
+            </div>
+            <div class="item-buy">
+              <b>₹290</b>
+              <button class="add-item" data-item="Avocado Sourdough" data-price="290" aria-label="Add Avocado Sourdough to bag" type="button">+</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="menu-card reveal" data-id="chocolate-brownie" data-category="bakery" data-name="chocolate brownie dark cocoa dessert">
+          <div class="menu-image" data-open-dossier="chocolate-brownie">
+            <img src="https://images.unsplash.com/photo-1606313564200-e75d5e30476c?auto=format&fit=crop&w=800&q=85" alt="Single-estate dark Chocolate Brownie" loading="lazy">
+            <span class="item-tag">A LITTLE INDULGENCE</span>
+            <span class="dossier-chip">Tasting Notes ↗</span>
+          </div>
+          <div class="item-details">
+            <div>
+              <small>BAKERY · WARM SERVE</small>
+              <h3 data-open-dossier="chocolate-brownie">Chocolate Brownie</h3>
+              <p>Rich single-estate cocoa, molten centre, and crisp edges.</p>
+            </div>
+            <div class="item-buy">
+              <b>₹150</b>
+              <button class="add-item" data-item="Chocolate Brownie" data-price="150" aria-label="Add Chocolate Brownie to bag" type="button">+</button>
+            </div>
+          </div>
+        </article>
+      </div>
+
+      <p class="menu-empty hidden" id="menuEmpty">No creations match your search. Try "espresso", "chai", or clear your filter.</p>
+      <p class="menu-note">Core coffee &amp; chai pricing is synchronized with the Atelier AI Concierge knowledge base.</p>
+
+      <div class="menu-bottom reveal">
+        <span>GOOD THINGS COME IN SMALL BATCHES <span class="scribble">✦</span></span>
+        <a class="button outline" href="#booking">Pair it with a table <span>↗</span></a>
+      </div>
+    </section>
+
+    <!-- Chapter 03: Interactive 3D Craft & Ritual Choreography -->
+    <section class="ritual section page-section" id="ritual" data-scene-chapter="ritual">
+      <div class="ritual-visual-col reveal">
+        <div class="ritual-aperture">
+          <div class="aperture-frame">
+            <div class="aperture-badge" id="ritualStageBadge">CHAPTER 01 · ORIGIN HARVEST</div>
+            <div class="aperture-photo-card" id="ritualPhotoCard">
+              <img src="https://images.unsplash.com/photo-1511920170033-f8396924c348?auto=format&fit=crop&w=1000&q=85" alt="Barista crafting a slow pour over coffee" loading="lazy">
+              <div class="aperture-overlay">
+                <span id="ritualSpecTitle">CHIKMAGALUR · 1,450M</span>
+                <small id="ritualSpecSub">Shade-grown heirloom Arabica</small>
+              </div>
+            </div>
+            <div class="aperture-controls">
+              <span>INTERACTIVE 3D FOCUS</span>
+              <strong id="ritual3dHint">Select a stage to shift camera &amp; lighting</strong>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div class="ritual-copy reveal">
+        <p class="kicker">THE ATELIER RITUAL · THREE MOVEMENTS</p>
+        <h2>Not just coffee.<br><em>A choreography.</em></h2>
+        <p>
+          Every cup begins days before it meets porcelain. Select any movement below to glide the 3D studio camera through our sourcing, roasting, and extraction craft.
+        </p>
+
+        <div class="ritual-steps" role="tablist" aria-label="Brewing ritual stages">
+          <button class="ritual-step active" type="button" data-ritual-stage="0" aria-selected="true">
+            <span class="step-num">01</span>
+            <div>
+              <strong>High-Altitude Sourcing</strong>
+              <p>Washed &amp; honey-processed Arabica lots harvested above 1,400 metres.</p>
+            </div>
+            <i aria-hidden="true">→</i>
+          </button>
+
+          <button class="ritual-step" type="button" data-ritual-stage="1" aria-selected="false">
+            <span class="step-num">02</span>
+            <div>
+              <strong>Precision Ember Roast</strong>
+              <p>Slow drum caramelization stopped moments past first crack for silkiness.</p>
+            </div>
+            <i aria-hidden="true">→</i>
+          </button>
+
+          <button class="ritual-step" type="button" data-ritual-stage="2" aria-selected="false">
+            <span class="step-num">03</span>
+            <div>
+              <strong>The 9-Bar Extraction</strong>
+              <p>28 seconds at 92°C, yielding mahogany-gold crema and dark cocoa aromatics.</p>
+            </div>
+            <i aria-hidden="true">→</i>
+          </button>
+        </div>
+
+        <a class="text-link" href="#visit">Experience it at the Jaipur bar <span>↗</span></a>
+      </div>
+    </section>
+
+    <!-- Chapter 04: Architectural Spaces Gallery -->
+    <section class="gallery section page-section" id="gallery" data-scene-chapter="gallery">
+      <div class="section-top reveal">
+        <div>
+          <p class="kicker">ARCHITECTURAL SANCTUARIES</p>
+          <h2>Stay for the <em>atmosphere.</em></h2>
+        </div>
+        <p class="section-desc">Sunlit travertine corners, quiet acoustic warmth, and unhurried conversation.</p>
+      </div>
+
+      <div class="gallery-grid">
+        <figure class="reveal">
+          <div class="gallery-frame">
+            <img src="https://images.unsplash.com/photo-1501339847302-ac426a4a7cbb?auto=format&fit=crop&w=900&q=85" alt="Sunlit seating corner at Atelier Café" loading="lazy">
+          </div>
+          <figcaption>THE SUNLIT ATRIUM <span>01</span></figcaption>
+        </figure>
+        <figure class="reveal">
+          <div class="gallery-frame">
+            <img src="https://images.unsplash.com/photo-1495474472287-4d71bcdd2085?auto=format&fit=crop&w=900&q=85" alt="Espresso poured on stone table" loading="lazy">
+          </div>
+          <figcaption>THE ESPRESSO BAR <span>02</span></figcaption>
+        </figure>
+        <figure class="reveal">
+          <div class="gallery-frame">
+            <img src="https://images.unsplash.com/photo-1559925393-8be0ec4767c8?auto=format&fit=crop&w=900&q=85" alt="Warm evening lounge seating" loading="lazy">
+          </div>
+          <figcaption>THE EVENING LOUNGE <span>03</span></figcaption>
+        </figure>
+      </div>
+    </section>
+
+    <!-- Chapter 05: Visit & Reservations -->
+    <section class="visit page-section" id="visit" data-scene-chapter="visit">
+      <div class="visit-intro reveal">
+        <p class="kicker">YOUR TABLE IS WAITING</p>
+        <h2>Come as you are.<br><em>Stay awhile.</em></h2>
+        <p>Bring a friend, bring a sketchbook, or simply pause between hours in the heart of Jaipur.</p>
+        <div class="visit-art">see you<br><em>soon ✦</em></div>
+      </div>
+
+      <div class="visit-details reveal">
+        <div class="visit-meta-row">
+          <small>FIND OUR SANCTUARY</small>
+          <strong>C-Scheme, Jaipur, Rajasthan, India</strong>
+          <span>Sample flagship location for Atelier Café experience.</span>
+        </div>
+        <div class="visit-meta-row">
+          <small>OPENING HOURS</small>
+          <strong>Every day · 8:00 AM – 9:00 PM</strong>
+        </div>
+        <div class="visit-meta-row">
+          <small>CONCIERGE DESK</small>
+          <strong>hello@ateliercafe.example</strong>
+          <span>Need menu guidance? Tap the AI Concierge in the bottom-right corner.</span>
+        </div>
+
+        <form id="booking" class="booking">
+          <p class="kicker">RESERVE YOUR SEAT · DEMO PASS</p>
+          <div class="booking-fields">
+            <label>
+              Your name
+              <input name="name" required placeholder="What should we call you?">
+            </label>
+            <label>
+              Guests
+              <select name="guests">
+                <option>2 guests</option>
+                <option>1 guest</option>
+                <option>3 guests</option>
+                <option>4 guests</option>
+                <option>5+ guests</option>
+              </select>
+            </label>
+            <label>
+              Date
+              <input name="date" type="date" required>
+            </label>
+            <label>
+              Time
+              <select name="time">
+                <option>10:00 AM</option>
+                <option>11:00 AM</option>
+                <option>12:00 PM</option>
+                <option>1:00 PM</option>
+                <option>4:00 PM</option>
+                <option>5:00 PM</option>
+                <option>6:00 PM</option>
+                <option>7:00 PM</option>
+              </select>
+            </label>
+            <label class="booking-span">
+              Preferred zone
+              <select name="zone">
+                <option>The Sunlit Atrium</option>
+                <option>Espresso Tasting Counter</option>
+                <option>Quiet Courtyard Corner</option>
+              </select>
+            </label>
+          </div>
+          <button class="button gold booking-submit" type="submit">Request a table <span>↗</span></button>
+          <div class="booking-confirmation hidden" id="bookingConfirmation" role="status"></div>
+          <span class="booking-note">Demo reservation only — no real booking is transmitted.</span>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <a class="logo" href="#home">
+      <span class="logo-icon">a</span>
+      <span>atelier<small>COFFEE · BAKERY · SLOW LIVING</small></span>
+    </a>
+    <span>© 2026 Atelier Café · Jaipur · Coffee · Culture · Craft</span>
+    <div>
+      <a href="#menu">Collection</a>
+      <a href="#ritual">The Craft</a>
+      <a href="#visit">Visit</a>
+      <a href="#home">Back to top ↑</a>
+    </div>
+  </footer>
+
+  <!-- Tasting Dossier Modal -->
+  <div class="dossier-modal" id="dossierModal" role="dialog" aria-modal="true" aria-labelledby="dossierTitle" aria-hidden="true">
+    <div class="dossier-card">
+      <button class="close-button dossier-close" id="dossierClose" aria-label="Close tasting dossier">×</button>
+      <div class="dossier-media">
+        <img id="dossierImg" src="" alt="">
+        <span class="dossier-origin-tag" id="dossierOrigin"></span>
+      </div>
+      <div class="dossier-body">
+        <p class="kicker" id="dossierCategory"></p>
+        <h3 id="dossierTitle"></h3>
+        <p class="dossier-desc" id="dossierDesc"></p>
+
+        <div class="dossier-notes" id="dossierNotes"></div>
+
+        <div class="dossier-meters">
+          <div>
+            <div class="meter-head"><span>Intensity</span><b id="dossierIntensityVal"></b></div>
+            <div class="meter-track"><span id="dossierIntensityBar"></span></div>
+          </div>
+          <div>
+            <div class="meter-head"><span>Velvet Body</span><b id="dossierBodyVal"></b></div>
+            <div class="meter-track"><span id="dossierBodyBar"></span></div>
+          </div>
+        </div>
+
+        <div class="dossier-pairing">
+          <small>ATELIER PAIRING RECOMMENDATION</small>
+          <strong id="dossierPairing"></strong>
+        </div>
+
+        <div class="dossier-actions">
+          <span class="dossier-price" id="dossierPrice"></span>
+          <button class="button gold" id="dossierAddBtn" type="button">Add to Bag <span>+</span></button>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Tasting Bag Slide-Over Drawer -->
+  <aside class="cart-drawer" id="cartDrawer" aria-hidden="true" aria-label="Your tasting bag">
+    <div class="drawer-head">
+      <div>
+        <small>YOUR CURATED ORDER</small>
+        <h3>Your bag <span class="scribble">✦</span></h3>
+      </div>
+      <button id="cartClose" class="close-button" aria-label="Close bag" type="button">×</button>
+    </div>
+    <div id="cartItems" class="cart-items">
+      <p class="empty-cart">Your bag is waiting for something extraordinary.</p>
+    </div>
+    <div class="cart-total">
+      <span>Subtotal</span>
+      <b id="cartTotal">₹0</b>
+    </div>
+    <button class="button gold checkout" id="checkout" type="button">Continue <span>↗</span></button>
+    <p class="cart-disclaimer">Demo checkout only. No payment is processed.</p>
+  </aside>
+
+  <div class="overlay" id="overlay"></div>
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+  <!-- Application Scripts -->
+  <script type="module" src="script.js"></script>
+
+  <!-- Preserved Botpress AI Café Concierge Integration -->
+  <link rel="stylesheet" href="https://vdk-viber-runtime-prod.bot.botpress.host/edge/webchat.css">
+  <script src="https://vdk-viber-runtime-prod.bot.botpress.host/edge/webchat.js"></script>
+  <script>
+    fetch("https://vdk-viber-runtime-prod.bot.botpress.host/edge/bots/7b20c214-4bb2-42b7-933c-8999a014453d/config")
+      .then(function (r) { return r.json(); })
+      .then(function (data) {
+        if (window.VdkEdgeWebchat && data && data.webchat) {
+          window.VdkEdgeWebchat.mount(Object.assign({}, data.webchat, {
+            mode: "bubble",
+            baseUrl: "https://vdk-viber-runtime-prod.bot.botpress.host",
+            botId: "7b20c214-4bb2-42b7-933c-8999a014453d"
+          }));
+        }
+      })
+      .catch(function (e) {
+        console.warn("Botpress webchat initialization skipped:", e);
+      });
+  </script>
+</body>
+</html>
