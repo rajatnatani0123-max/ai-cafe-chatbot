@@ -22,6 +22,15 @@
 </div><p class="menu-disclaimer">Sample menu for this project prototype. Prices and availability can be edited.</p></section>
 <section class="visit" id="visit"><div><p class="eyebrow">YOUR TABLE IS WAITING</p><h2>Make room for<br><em>a good moment.</em></h2></div><div class="visit-details"><p>Monday — Sunday<br><strong>8:00 AM — 9:00 PM</strong></p><p>Jaipur, Rajasthan<br><strong>India</strong></p><button class="primary" id="chatOpen3">Ask a question <span>↗</span></button></div></section>
 </main><footer><a class="brand" href="#"><span class="brand-mark">A</span> ATELIER <small>CAFÉ</small></a><span>© 2026 Atelier Café · AI Café Chatbot Project</span><span>Crafted with care.</span></footer>
-<div class="chat-panel" id="chatPanel" aria-hidden="true"><div class="chat-head"><div><b>Atelier Café Assistant</b><small>Ask about our menu, hours & more</small></div><button id="chatClose" aria-label="Close chat">×</button></div><div class="chat-body" id="chatBody"><div class="bot-bubble">Hello! ☕ Welcome to Atelier Café. I can help you with menu items, prices, opening hours and recommendations.<br><br><small>To enable live AI replies, add your Botpress Webchat configuration URL below.</small></div></div><form id="configForm" class="config-form"><label for="configUrl">Botpress Webchat config URL</label><input id="configUrl" type="url" placeholder="https://cdn.botpress.cloud/webchat/v2/.../config.js" required><button type="submit">Connect chatbot</button></form><div class="chat-foot">Prototype assistant · Menu details are sample data</div></div>
+<div class="chat-panel" id="chatPanel" aria-hidden="true"><div class="chat-head"><div><b>Atelier Café Assistant</b><small>Ask about our menu, hours & more</small></div><button id="chatClose" aria-label="Close chat">×</button></div><div class="chat-body" id="chatBody"><div class="bot-bubble">Hello! ☕ Welcome to Atelier Café. I can help you with menu items, prices, opening hours and recommendations.<br><br><small>To enable live AI replies, add your Botpress Webchat configuration URL below.</small></div></div><div class="config-form"><p style="font-size:12px;line-height:1.7;color:#847a6d">Our live AI assistant is ready. Use the chat bubble at the bottom-right of this page to ask about menu items, prices, opening hours, and recommendations.</p></div><div class="chat-foot">Prototype assistant · Menu details are sample data</div></div>
 <script src="script.js"></script>
+<link rel="stylesheet" href="https://vdk-viber-runtime-prod.bot.botpress.host/edge/webchat.css" />
+<script src="https://vdk-viber-runtime-prod.bot.botpress.host/edge/webchat.js"></script>
+<script>
+  fetch("https://vdk-viber-runtime-prod.bot.botpress.host/edge/bots/7b20c214-4bb2-42b7-933c-8999a014453d/config")
+    .then((res) => res.json())
+    .then(({ webchat }) =>
+      VdkEdgeWebchat.mount({ ...webchat, mode: "bubble", baseUrl: "https://vdk-viber-runtime-prod.bot.botpress.host", botId: "7b20c214-4bb2-42b7-933c-8999a014453d" })
+    )
+</script>
 </body></html>
